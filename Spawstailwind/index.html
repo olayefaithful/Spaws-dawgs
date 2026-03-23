@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPAWS Grooming</title>
+  <link rel="stylesheet" href="Styles/styles.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h1 class="logo">SPAWS Grooming</h1>
+
+    <!-- Desktop Links -->
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="plan.html">Expansion Plan</a>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- HERO WITH IMAGE -->
+  <header class="hero-img">
+    <div class="hero-content">
+      <h2>A Fresh Start at Yellowstone</h2>
+      <p>Premium grooming, daycare, and boarding — now with more space and better service.</p>
+
+      <div class="hero-buttons">
+        <a href="plan.html" class="btn green">View Expansion Plan</a>
+        <a href="#" class="btn gold">Book Grooming</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <h3>About SPAWS</h3>
+    <p>
+      Spaws Grooming is expanding into a full-service pet care center. With our move to the Yellowstone location,
+      we’re increasing grooming capacity, adding daycare and boarding, and improving the customer experience.
+    </p>
+  </section>
+
+  <!-- SERVICES WITH HOVER CARDS -->
+  <section class="section">
+    <h3>Our Services</h3>
+
+    <div class="card-grid">
+      <div class="service-card">
+        <h4>Grooming</h4>
+        <p>Professional grooming with consistent quality and expanded capacity.</p>
+      </div>
+
+      <div class="service-card">
+        <h4>Daycare</h4>
+        <p>Safe, structured play for dogs of all sizes. Memberships available.</p>
+      </div>
+
+      <div class="service-card">
+        <h4>Boarding</h4>
+        <p>Comfortable kennels, extended hours, and discounts for longer stays.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h3>See What’s Coming Next</h3>
+    <p>Explore our full expansion plan and future services.</p>
+    <a href="plan.html" class="btn gold">View Expansion Plan</a>
+  </section>
+
+  <!-- JS for Hamburger -->
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+      hamburger.classList.toggle("open");
+      navLinks.classList.toggle("open");
+    });
+  </script>
+
+</body>
+</html>
